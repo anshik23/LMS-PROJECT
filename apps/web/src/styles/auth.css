@@ -6,7 +6,7 @@
 /* Two-column form grid (Register) */
 
 .register-box {
-  max-width: 560px;
+  max-width: 580px;
 }
 
 .auth-grid {
@@ -23,8 +23,8 @@
 
 .register-page .login-main {
   align-items: flex-start;
-  padding-top: 48px;
-  padding-bottom: 48px;
+  padding-top: 56px;
+  padding-bottom: 56px;
 }
 
 .register-page .login-aside {
@@ -38,10 +38,10 @@
 
 .login-success {
   margin: 0 0 16px;
-  padding: 10px 12px;
-  border-radius: 6px;
-  background: #e8f3ec;
-  color: #1f6b3b;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #eaf7ee;
+  color: #1d7a3a;
   font-size: 14px;
 }
 

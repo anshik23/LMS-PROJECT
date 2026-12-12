@@ -19,7 +19,7 @@
   background: transparent;
   color: var(--primary);
   font-size: 15px;
-  font-weight: 600;
+  font-weight: 500;
   padding: 0;
   margin-bottom: 20px;
 }
@@ -38,20 +38,23 @@
 
 .video-player-title {
   text-align: left;
-  font-size: 28px;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
   margin-bottom: 8px;
 }
 
 .video-player-description {
   color: var(--muted);
-  margin-bottom: 22px;
+  font-size: 16px;
+  margin-bottom: 24px;
 }
 
 .video-progress-badge {
   background: var(--primary-soft);
   color: var(--primary-dark);
-  padding: 6px 12px;
-  border-radius: 6px;
+  padding: 6px 14px;
+  border-radius: 980px;
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
@@ -61,10 +64,10 @@
 
 .video-player-wrapper {
   position: relative;
-  background: #10151c;
-  border-radius: 12px;
+  background: #000;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: var(--shadow);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
 }
 
 .video-player-wrapper iframe {
@@ -81,22 +84,24 @@
 
 .video-controls {
   position: relative;
-  background: var(--surface);
-  border-top: 1px solid var(--line);
-  padding: 14px 18px 16px;
+  background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding: 16px 20px 18px;
 }
 
 .video-progress {
   width: 100%;
-  height: 5px;
+  height: 4px;
   appearance: none;
   -webkit-appearance: none;
-  background: var(--line);
+  background: var(--neutral-soft-hover);
   border-radius: 10px;
   padding: 0;
   border: none;
   cursor: pointer;
-  margin-bottom: 12px;
+  margin-bottom: 14px;
 }
 
 .video-progress:focus {
@@ -110,9 +115,9 @@
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: var(--primary);
-  border: 2px solid #fff;
-  box-shadow: 0 1px 4px rgba(20, 30, 45, 0.3);
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
   cursor: pointer;
 }
 
@@ -121,8 +126,9 @@
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: var(--primary);
-  border: 2px solid #fff;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.3);
   cursor: pointer;
 }
 
@@ -136,7 +142,7 @@
 .video-control-button,
 .video-extra-button {
   height: 36px;
-  border-radius: 8px;
+  border-radius: 10px;
   background: var(--neutral-soft);
   color: var(--ink);
   display: flex;
@@ -144,7 +150,7 @@
   justify-content: center;
   padding: 0;
   font-size: 15px;
-  transition: background 0.2s, color 0.2s;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.15s ease;
 }
 
 .video-control-button {
@@ -153,9 +159,9 @@
 
 .video-extra-button {
   min-width: 36px;
-  padding: 0 8px;
+  padding: 0 10px;
   font-size: 12px;
-  font-weight: 700;
+  font-weight: 600;
 }
 
 .video-control-button:hover,
@@ -170,8 +176,8 @@
 }
 
 .video-play-button {
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   background: var(--primary);
   color: #fff;
@@ -179,7 +185,7 @@
 }
 
 .video-play-button:hover {
-  background: var(--primary-dark);
+  background: #0077ed;
 }
 
 .skip-number {
@@ -191,6 +197,7 @@
 .video-time {
   color: var(--muted);
   font-size: 13px;
+  font-variant-numeric: tabular-nums;
   white-space: nowrap;
   margin: 0 0 0 4px;
 }
@@ -207,7 +214,7 @@
   height: 4px;
   appearance: none;
   -webkit-appearance: none;
-  background: var(--line);
+  background: var(--neutral-soft-hover);
   border-radius: 10px;
   padding: 0;
   border: none;
@@ -229,16 +236,18 @@
   bottom: 48px;
   right: 0;
   min-width: 160px;
-  padding: 8px;
-  background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  box-shadow: var(--shadow);
+  padding: 6px;
+  background: rgba(255, 255, 255, 0.88);
+  -webkit-backdrop-filter: saturate(180%) blur(24px);
+  backdrop-filter: saturate(180%) blur(24px);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.18);
   z-index: 20;
 }
 
 .video-popup p {
-  margin: 4px 8px 8px;
+  margin: 6px 10px 8px;
   color: var(--muted);
   font-size: 12px;
   font-weight: 600;
@@ -249,17 +258,17 @@
   width: 100%;
   background: transparent;
   padding: 8px 10px;
-  border-radius: 6px;
+  border-radius: 8px;
   color: var(--ink);
   text-align: left;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .speed-menu button:hover,
 .settings-menu button:hover,
 .speed-menu button.selected {
-  background: var(--primary-soft);
-  color: var(--primary-dark);
+  background: var(--primary);
+  color: #fff;
 }
 
 .settings-menu {
@@ -277,13 +286,17 @@
   font-size: 11px;
 }
 
+.settings-menu button:hover strong {
+  color: #fff;
+}
+
 /* Below the player */
 
 .video-bottom-info {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 16px;
+  margin-top: 18px;
 }
 
 .video-lesson {
@@ -347,7 +360,11 @@
   }
 
   .video-player-title {
-    font-size: 22px;
+    font-size: 26px;
+  }
+
+  .video-player-wrapper {
+    border-radius: 16px;
   }
 
   .video-player-wrapper iframe {
